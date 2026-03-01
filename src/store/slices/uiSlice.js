@@ -1,0 +1,21 @@
+export const createUiSlice = (set) => ({
+    activePanel: 'recorder',
+    showInstrumentCatalog: false,
+    showExportModal: false,
+    showProjectBrowser: false,
+    showHumRecorder: false,
+    isLoading: false,
+    loadingMessage: '',
+    error: null,
+    editingMidiTrackId: null,
+
+    setActivePanel: (panel) => set({ activePanel: panel }),
+    setShowInstrumentCatalog: (v) => set({ showInstrumentCatalog: v }),
+    setShowExportModal: (v) => set({ showExportModal: v }),
+    setShowProjectBrowser: (v) => set({ showProjectBrowser: v }),
+    setShowHumRecorder: (v) => set({ showHumRecorder: v }),
+    setLoading: (isLoading, message = '') => set({ isLoading, loadingMessage: message }),
+    setError: (error) => set({ error }),
+    clearError: () => set({ error: null }),
+    setEditingMidiTrack: (id) => set({ editingMidiTrackId: id }),
+})

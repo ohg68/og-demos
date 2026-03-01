@@ -1,0 +1,6 @@
+{
+    "appId": "com.ogdemos.app",
+    "appName": "OG Demos",
+    "webDir": "dist",
+    "bundledWebRuntime": false
+}
